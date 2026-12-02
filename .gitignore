@@ -1,7 +1,13 @@
-# Publish only the presentation and its site entry files.
+# Publish only the presentations and their site entry files.
 /*
 !/.gitignore
 !/.nojekyll
 !/Commercial Proposal.html
 !/index.html
 !/README.md
+!/CLAUDE.md
+!/pitch/
+!/tools/
+
+# generated output
+dist/
