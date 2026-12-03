@@ -10,6 +10,13 @@ Open the presentation and select **Edit text**. Use **Save HTML** to download yo
 
 You can also edit the HTML and CSS directly. The root `index.html` opens the deck and preserves slide links such as `#slide-12`.
 
+## Skyborn Renewables pitch deck
+
+`pitch/skyborn/` holds the 39-slide Skyborn pitch as separate files (HTML, CSS, JS, images, font), so it can be edited with an AI agent or any code editor. Open `pitch/skyborn/index.html` in a browser. See `CLAUDE.md` for the slide structure and editing rules.
+
+- `python3 tools/build_single_file.py` builds one self-contained HTML in `dist/`.
+- `python3 tools/export_pdf.py` exports a PDF in `dist/` (needs Playwright and Chromium).
+
 ## Template content
 
 Keep recipient-specific content generic until preparing a proposal for a particular customer. The partner logos, Design Concept example, Yokohama case study and Yuliya's Andersen contact details are approved standard content.
